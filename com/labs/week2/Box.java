@@ -6,17 +6,24 @@ package com.labs.week2;
 
 public class Box<T> {
 
-    //Placeholder for 
+    //T: placeholder for a data type
+    //Type is decided when an instance is created
     private T value;
-
-
-    public Box(T value){
+    
+  
+    //Adds new value to Box
+    public void add(T value){
         this.value = value;
-
     }
 
-    public void add(T value){
-        
+    //Removes value from Box
+    public void delete(){
+        this.value = null;
+    }
+
+    //Returns stored item
+    public T get(){
+        return value;
     }
 
 

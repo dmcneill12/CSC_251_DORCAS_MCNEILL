@@ -28,6 +28,12 @@ public Student(String name, double gpa){
         return gpa;
     }
 
+    //Displaying Student object as readable text
+    //Without method, value returned is : com.labs.week2.Student@6b95977
+    public String toString(){
+        return "Student Name:"+ name + " , GPA: " + gpa;
+    }
+
 }
 
 

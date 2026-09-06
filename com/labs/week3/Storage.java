@@ -10,17 +10,17 @@ public class Storage<T> {
     private ArrayList<T> items;
     private int count = 0;
 
-    //Constructor
+    //Constructor that creates ArrayList
     public Storage(int size){
-        //Initialize Array
-         items = new ArrayList<>(size);
+        //Initialize Array with specified size
+         items = new ArrayList<>(size); 
         
     }
 
     public void add(T item){
         //Add item to array
         items.add(item);
-        count++;
+        count++; //Increase number of stored item
     }
 
     public T get(int index){

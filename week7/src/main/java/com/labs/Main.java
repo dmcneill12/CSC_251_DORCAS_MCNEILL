@@ -90,15 +90,15 @@ public class Main {
 
         for (Book book : salesMap.values()) {
             // Calculate total revenue for all books
-            totalRevAllBooks += book.totalRevenue();
+            totalRevAllBooks += book.totalRevenue;
 
             // Find the best-selling book 
-            if (bestSeller == null || book.totalRevenue() > bestSeller.totalRevenue()) {
+            if (bestSeller == null || book.totalRevenue > bestSeller.totalRevenue) {
                 bestSeller = book;
             }
 
             // Find the book with the highest quantity sold
-            if (highestQtySold == null || book.totalQuantitySold() > highestQtySold.totalQuantitySold()) {
+            if (highestQtySold == null || book.totalQuantitySold > highestQtySold.totalQuantitySold) {
                 highestQtySold = book;
             }
         }

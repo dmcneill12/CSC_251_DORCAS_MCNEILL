@@ -48,5 +48,5 @@ void testWithdrawNegativeAmount() {
     assertEquals(100, account.getBalance());
 }
 
-
 }
+

@@ -26,6 +26,17 @@ public void withdraw(double amount) {
     }
 }
 
+//Transfers money from one account to another
+public void transferTo(BankAccount target, double amount) {
+        //Check if transfer amount is valid and that funds are available
+    if (amount > 0 && amount <= this.balance) {
+        //Remove money from current account
+        withdraw(amount);
+        //Add money to target account
+        target.balance += amount;
+    }
+}
+
 
 
 

@@ -13,7 +13,7 @@ public class GenericUtils {
             //Print current item/value from list
             System.out.println(value);
         }
-    }
+    }  
 
     //retrieve last element in list
     public static <T> T getLast(List<T> list){
@@ -27,7 +27,7 @@ public class GenericUtils {
         int lastValue = list.size() - 1;
         return list.get(lastValue);
 
-    }
+    } 
 
     //Store list in an Array
     public static <T> Object[] setList(List<T> list){

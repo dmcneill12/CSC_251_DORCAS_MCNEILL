@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="BankAccountTest" time="0.314" tests="5" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="BankAccountTest" time="0.255" tests="6" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="25"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25.0.3\bin"/>
-    <property name="sun.java.command" value="C:\Users\mcnei\AppData\Local\Temp\surefire2838477265263441161\surefirebooter-20261010172714672_3.jar C:\Users\mcnei\AppData\Local\Temp\surefire2838477265263441161 2026-10-10T17-27-14_145-jvmRun1 surefire-20261010172714672_1tmp surefire_0-20261010172714672_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\mcnei\AppData\Local\Temp\surefire6520809665487613971\surefirebooter-20261011014438209_3.jar C:\Users\mcnei\AppData\Local\Temp\surefire6520809665487613971 2026-10-11T01-44-37_706-jvmRun1 surefire-20261011014438209_1tmp surefire_0-20261011014438209_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="c:\CSC_251_DORCAS_MCNEILL\bank_account\target\test-classes;c:\CSC_251_DORCAS_MCNEILL\bank_account\target\classes;C:\Users\mcnei\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.0\junit-jupiter-5.10.0.jar;C:\Users\mcnei\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\mcnei\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\mcnei\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\mcnei\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\mcnei\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar;C:\Users\mcnei\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\mcnei\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\mcnei\AppData\Local\Temp\surefire2838477265263441161\surefirebooter-20261010172714672_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\mcnei\AppData\Local\Temp\surefire6520809665487613971\surefirebooter-20261011014438209_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="25.0.3+9-LTS-195"/>
@@ -50,7 +50,7 @@
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Java\jdk-25.0.3\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;c:\Users\mcnei\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\mcnei\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\QuickTime\QTSystem\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\mcnei\AppData\Local\Microsoft\WindowsApps;C:\Users\mcnei\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\mcnei\.dotnet\tools;."/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-25.0.3\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;c:\Users\mcnei\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\mcnei\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\QuickTime\QTSystem\;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\mcnei\AppData\Local\Microsoft\WindowsApps;C:\Users\mcnei\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\mcnei\.dotnet\tools;c:\Users\mcnei\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="stderr.encoding" value="Cp1252"/>
     <property name="java.vendor" value="Oracle Corporation"/>
@@ -59,9 +59,10 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="testWithdrawValidAmount" classname="BankAccountTest" time="0.119"/>
-  <testcase name="testWithdrawOverdraft" classname="BankAccountTest" time="0.011"/>
-  <testcase name="testDepositZeroAmount" classname="BankAccountTest" time="0.012"/>
-  <testcase name="testDepositPositiveAmount" classname="BankAccountTest" time="0.009"/>
-  <testcase name="testWithdrawNegativeAmount" classname="BankAccountTest" time="0.003"/>
+  <testcase name="testWithdrawValidAmount" classname="BankAccountTest" time="0.099"/>
+  <testcase name="testWithdrawOverdraft" classname="BankAccountTest" time="0.004"/>
+  <testcase name="testDepositZeroAmount" classname="BankAccountTest" time="0.003"/>
+  <testcase name="testDepositPositiveAmount" classname="BankAccountTest" time="0.004"/>
+  <testcase name="testWithdrawNegativeAmount" classname="BankAccountTest" time="0.002"/>
+  <testcase name="testMultiTransactions" classname="BankAccountTest" time="0.012"/>
 </testsuite>

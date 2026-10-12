@@ -99,7 +99,6 @@ void testTransferTo(){
     assertEquals(50, account2.getBalance()); //Verify that balance is 50
 }
 
-
 // 1. Writing tests clarifies requirements by making you understand the expected outcome before implementing the code. 
 // It shifts focus from just writing code to understanding the problem and designing a solution.
 

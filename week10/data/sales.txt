@@ -1,0 +1,5 @@
+S001,John Smith,Laptop,1200.0,0.1
+S002,Maria Lopez,Monitor,300.0,0.05
+S004,Sarah Johnson,Tablet,600.0,0.15
+S005,Alice Brown,Tablet,299.99,0.15
+S006,Bob Green,Headphones,79.99,0.05

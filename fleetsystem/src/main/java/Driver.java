@@ -60,11 +60,13 @@ public class Driver {
 
     //Update Driver Information
     public boolean updateDriverStatus(String newDriverStatus) {
+        //Check if the new driver status is valid
        if (newDriverStatus == null){
         System.out.println("Invalid driver Status");
         return false;
        }
 
+       //Chack if status is one of the valid options
        if (newDriverStatus.equalsIgnoreCase("Available") ||
            newDriverStatus.equalsIgnoreCase("Unavailable") || 
            newDriverStatus.equalsIgnoreCase("OnTrip")|| 
@@ -74,6 +76,7 @@ public class Driver {
            return true;
        }
 
+       //Reject invalid status
        System.out.println("Invalid driver Status");
        return false;
     }

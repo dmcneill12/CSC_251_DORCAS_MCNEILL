@@ -69,4 +69,17 @@ public class Vehicle {
         return true;
     }
 
+    //Check if vehicle is available for use
+    public boolean canBeUsed(){
+        //Check if vehicle is available
+        if(status.equalsIgnoreCase("Available")){
+            return true;
+        }
+        //Vehicle is not available
+        System.out.println("Vehicle is not available for use");
+        return false;
+    }
+
+    //Vehicle 
+
 }

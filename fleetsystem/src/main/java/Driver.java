@@ -58,11 +58,29 @@ public class Driver {
         return driverStatus;
     }
 
+
+    // Driver qualifications and availability management
+    public boolean updateQualifications(String newQualifications) {
+     //reject null or empty qualifications
+        if (newQualifications == null || newQualifications.trim().isEmpty()) {
+            System.out.println("Invalid qualifications");
+            return false;
+        }
+        //Accept valid qualifications
+        if(newQualifications.equalsIgnoreCase("Qualified") || 
+           newQualifications.equalsIgnoreCase("Unqualified")) {
+            this.qualifications = newQualifications;
+            return true;
+        }
+        return false;
+    }
+
+
     //Update Driver Information
     public boolean updateDriverStatus(String newDriverStatus) {
         //Check if the new driver status is valid
        if (newDriverStatus == null){
-        System.out.println("Invalid driver Status");
+        System.out.println("Invalid Driver Status");
         return false;
        }
 
@@ -77,7 +95,21 @@ public class Driver {
        }
 
        //Reject invalid status
-       System.out.println("Invalid driver Status");
+       System.out.println("Invalid Driver Status");
        return false;
     }
+
+    //Check if driver is available and qualified for trip
+    public boolean canBeAssigned(){
+        //Check if driver is available 
+        if (this.driverStatus.equalsIgnoreCase("Available") && 
+            this.qualifications.equalsIgnoreCase("Qualified")) {
+            return true;
+        }
+        //Reject if driver is not available or qualified
+      System.out.println("Driver is not available or qualified for trip");
+
+        return false;
+    }
+
 }

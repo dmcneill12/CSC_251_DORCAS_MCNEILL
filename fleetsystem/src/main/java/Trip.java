@@ -56,7 +56,7 @@ public class Trip {
             System.out.println("Invalid trip Status");
             return false;
         }
-        //Chack if status is one of the valid options
+        //Check if status is one of the valid options
         if (newTripStatus.equalsIgnoreCase("Scheduled") ||
             newTripStatus.equalsIgnoreCase("InProgress") || 
             newTripStatus.equalsIgnoreCase("Completed")|| 

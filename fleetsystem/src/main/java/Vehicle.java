@@ -72,7 +72,7 @@ public class Vehicle {
     //Check if vehicle is available for use
     public boolean canBeUsed(){
         //Check if vehicle is available
-        if(status.equalsIgnoreCase("Available")){
+        if( status != null && status.equalsIgnoreCase("Available")){
             return true;
         }
         //Vehicle is not available
@@ -80,6 +80,6 @@ public class Vehicle {
         return false;
     }
 
-    //Vehicle 
+    
 
 }

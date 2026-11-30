@@ -2,5 +2,5 @@
 {
     "java.jdt.ls.vmargs": "-Xms100m -Xmx2G -XX:+UseG1GC",
     "java.configuration.updateBuildConfiguration": "interactive",
-    "workbench.colorTheme": "More Purple"
+    "workbench.colorTheme": "Naruto Theme"
 }

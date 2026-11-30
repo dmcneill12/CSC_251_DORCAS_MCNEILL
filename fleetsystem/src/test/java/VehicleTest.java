@@ -39,10 +39,13 @@ public class VehicleTest {
     public void testVehicleAvailability() {
         Vehicle vehicle = new Vehicle("V001", "VIN123", "Ford", "Transit", 2023, 45000, "Available");
        //Verify availability based on status
-        assertTrue(vehicle.canBeUsed());
+        assertTrue(vehicle.canBeUsed()); 
 
         //Create vehicle with status "In Maintenance"
         Vehicle vehicle2 = new Vehicle("V002", "VIN456", "Chevrolet", "Express", 2022, 30000, "In Maintenance");
+
+        //Verify vehicle cannot be used
+        assertFalse(vehicle2.canBeUsed());
     }
 
     

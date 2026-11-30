@@ -65,6 +65,42 @@ public class TripTest {
         assertEquals("Scheduled", trip.getTripStatus());
     }
 
+    //Test if trip can be scheduled based on vehicle and driver availability
+    @Test
+    public void testTripScheduling() {
+        //Create vehicle for new trip 
+        Vehicle vehicle = new Vehicle("V004", "VIN321", "Chevrolet", "Express", 2023, 3000, "Available");
+
+        //Create driver for new trip
+        Driver driver = new Driver("D004", "Bob","Williams","L456789", "Class D", "2025-03-20", "Qualified", "Available");
+
+        //Create new trip with vehicle and driver
+        Trip trip = new Trip("T004", vehicle, driver, "2026-04-01", "2026-04-02", "Scheduled");
+
+        //Verify that the trip can be scheduled based on vehicle and driver availability
+        assertTrue(trip.canBeScheduled());
+
+        //Change driver qualification status to "Unqualified" and verify that the trip cannot be scheduled
+        driver.updateQualifications("Unqualified");
+        assertFalse(trip.canBeScheduled());
+    }
+
+    //Test trip scheduling with maintenance vehicle
+    @Test
+    public void testTripSchedulingWithMaintenanceVehicle() {
+        //Create vehicle for new trip with status "In Maintenance"
+        Vehicle vehicle = new Vehicle("V005", "VIN654", "Honda", "Civic", 2024, 1500, "In Maintenance");
+
+        //Create driver for new trip
+        Driver driver = new Driver("D005", "Charlie","Brown","L321654", "Class E", "2025-05-10", "Qualified", "Available");
+
+
+        //Create new trip with vehicle and driver
+        Trip trip = new Trip("T005", vehicle, driver, "2026-05-01", "2026-05-02", "Scheduled");
+
+        //Verify that the trip cannot be scheduled due to vehicle maintenance status
+        assertFalse(trip.canBeScheduled());
+    }
 
 
 }

@@ -68,4 +68,13 @@ public class Trip {
         System.out.println("Invalid trip Status");
         return false;
     }
+
+    //Check if trip can be scheduled
+    public boolean canBeScheduled() {
+        //Check if vehicle and driver are available
+        if (vehicle != null && driver != null) {
+            return vehicle.canBeUsed() && driver.canBeAssigned();
+        }
+        return false;
+    }
 }
